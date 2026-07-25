@@ -1,0 +1,69 @@
+{
+  "available_tools": [
+    {
+      "name": "read",
+      "description": "Read a file in the worktree."
+    },
+    {
+      "name": "write",
+      "description": "Create a NEW file. For existing files use edit."
+    },
+    {
+      "name": "edit",
+      "description": "Search-and-replace in an existing file (BlastGuard). Returns cascade warnings + callers + tests. old_text must be unique."
+    },
+    {
+      "name": "multi_edit",
+      "description": "Batch multiple search-and-replace edits on one file in a single call. Each edit: {old_text, new_text}. All old_texts must be unique and non-overlapping."
+    },
+    {
+      "name": "delete_file",
+      "description": "Delete a file from the worktree."
+    },
+    {
+      "name": "list_dir",
+      "description": "List directory contents. Returns file names, sizes, and types."
+    },
+    {
+      "name": "search",
+      "description": "AST-graph code search (BlastGuard). Queries: 'callers of X', 'callees of X', 'outline of FILE', 'tests for X', 'imports of FILE', 'find SYMBOL', 'grep PATTERN'. Returns compact results with signatures"
+    },
+    {
+      "name": "run_tests",
+      "description": "Run test suite (BlastGuard). Auto-detects pytest/jest/cargo. Annotates failures with 'YOU MODIFIED X (N edits ago)'."
+    },
+    {
+      "name": "run_command",
+      "description": "Run a shell command (300s timeout, no secrets). For git, pip, etc. Prefer dedicated tools when available."
+    },
+    {
+      "name": "exec",
+      "description": "Code mode: write+run a program in ONE step. Batch multiple operations; print only what you need. For investigation and verification, not deliverable files."
+    },
+    {
+      "name": "write_fact",
+      "description": "Share a discovered fact with other workers (function signature, pattern, warning)."
+    },
+    {
+      "name": "query_facts",
+      "description": "Query facts shared by other workers. Check before starting work."
+    },
+    {
+      "name": "ask_planner",
+      "description": "Ask the planner a question when the ticket is unclear, contradictory, or you must guess at intent. Asking is always better than guessing wrong and wasting the attempt. Examples: conflicting requiremen"
+    },
+    {
+      "name": "complete",
+      "description": "The ONLY way to finish a ticket. Call after all acceptance criteria pass."
+    }
+  ],
+  "worker_prompt_sections": [],
+  "known_issues": [],
+  "skill_effectiveness": [],
+  "tool_usage": [],
+  "improvements": [],
+  "cached_outputs": {},
+  "created_tools": [],
+  "mission_count": 0,
+  "updated_at": "2026-07-25T14:53:18Z"
+}

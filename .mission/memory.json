@@ -1,0 +1,24 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "review",
+      "ts": "2026-07-25T14:53:18.312664+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Mission confirmed. Planning first sprint\u2026",
+      "ts": "2026-07-25T14:53:18.312748+00:00"
+    }
+  ],
+  "reasoning_history": [],
+  "retrospectives": [],
+  "sprint_goals": [],
+  "compacted_summaries": [],
+  "credit_log": [],
+  "mission_description": "review",
+  "config": {
+    "max_context_tokens": 800000,
+    "keep_recent": 20
+  }
+}
